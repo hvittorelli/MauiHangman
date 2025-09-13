@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiHangman.MainPage">
+
+    <StackLayout Padding="20">
+        <!--Title-->
+        <Label Text="Hangman Game" FontSize="32" HorizontalOptions="Center" FontFamily="CossetteTitre-Bold.ttf"/>
+        
+        <!--Hangman Image (changes based on incorrect guess-->
+        <Image x:Name="HangmanImage" HeightRequest="200" HorizontalOptions="Center"/>
+
+        <!--Display Current Word-->
+        <Label x:Name="WordDisplay" FontSize="28" HorizontalOptions="Center" FontFamily="CossetteTitre-Bold.ttf"/>
+        
+        <!--Display Remaining Attempts-->
+        <Label x:Name="AttemptsLabel" Text="Attempts left: 6" FontSize="18" HorizontalOptions="Center" FontFamily="CossetteTitre-Bold.ttf"/>
+        
+        <!--Display Used Letters-->
+        <Label Text="Guessed Letters:" FontSize="18" HorizontalOptions="Center" FontFamily="CossetteTitre-Bold.ttf"/>
+        <Label x:Name="GuessedLetterLabel" FontSize="18" HorizontalOptions="Center" FontFamily="CossetteTitre-Bold.ttf"/>
+
+        <!--Keyboard for guessing letters-->
+        <FlexLayout x:Name="LetterGrid" Wrap="Wrap" JustifyContent="Center" Padding="10">
+            <!--Generate buttons A to Z-->
+            <Button Text="A" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="B" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="C" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="D" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="E" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="F" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="G" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="H" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="I" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="J" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="K" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="L" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="M" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="N" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="O" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="P" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="Q" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="R" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="S" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="T" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="U" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="V" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="W" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="X" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="Y" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+            <Button Text="Z" Clicked="LetterButton_Clicked" BackgroundColor="#8E3C84" FontFamily="CossetteTitre-Regular.ttf"/>
+        </FlexLayout>
+        
+        <!--Game Over Message-->
+        <Label x:Name="GameOverMessage" FontSize="24" HorizontalOptions="Center" IsVisible="False" FontFamily="CossetteTitre-Bold.ttf"/>
+        
+        <!--Play Again Button (initially hidden)-->
+        <Button x:Name="PlayAgainButton" Text="Play Again" IsVisible="False" Clicked="PlayAgainButton_Clicked" FontFamily="CossetteTitre-Bold.ttf"/>
+    </StackLayout>
+
+</ContentPage>
